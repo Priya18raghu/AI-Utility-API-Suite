@@ -87,3 +87,4 @@ Team
     return {
         "email": email.strip()
     }
+
